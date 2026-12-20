@@ -10,6 +10,8 @@ I previously worked as a student researcher at Google Search and as a research i
 
 ## Research Interests
 
+My research focuses on data-centric LLM training and efficient LLM inference through KV cache reuse:
+
 - **Data-centric LLM training:** data quality evaluation, token-level data selection, preference alignment
 - **Efficient LLM inference:** KV cache reuse for long-context and retrieval-augmented generation
 - **Earlier work:** fairness in machine learning, incentive mechanisms for federated learning
@@ -37,4 +39,16 @@ I previously worked as a student researcher at Google Search and as a research i
 - **Google, Mountain View** — Student Researcher, Google Search (December 2025–June 2026)
 - **Accenture Center for Advanced AI, Mountain View** — Research Intern (June 2025–September 2025; June 2024–September 2024)
 
+## Honors & Awards
+
+- UC Santa Cruz Chancellor's Fellowship (one of two recipients), 2022–2023
+- Best Paper Award, IEEE ICPADS, 2021
+- Luoge-Tianyou Fellowship (top 1%), Wuhan University, 2021
+- Outstanding Graduate (top 10%), Wuhan University, 2022
+
 {% include_relative _includes/service.md %}
+
+## Teaching
+
+- Teaching Assistant, CSE 30: Programming Abstractions: Python, UC Santa Cruz (Fall 2023, Winter 2026)
+- Teaching Assistant, CSE 40: Machine Learning Basics: Data Analysis and Empirical Methods, UC Santa Cruz (Spring 2024)

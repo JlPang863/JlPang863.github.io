@@ -2,32 +2,32 @@ main:
 
   - title: "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse"
     authors: Yi Zhong*, <strong>Jinlong Pang*</strong>, Cheng-Wei Ching, Chaeeun Kim, Rui Zhang, Chen Qian, Liting Hu (*Equal contribution)
-    conference_short: ICLR
+    conference_short: "ICLR '27"
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
     image: ./assets/img/pubs/surrokv.webp
 
   - title: "Detecting Errors in AI-Generated Annotations: When and Why Semantic Neighbors Help"
     authors: Na Di, Ling Li, Zhe Tang, Hao Cheng, <strong>Jinlong Pang</strong>, Jiaheng Wei, Zhaowei Zhu
-    conference_short: ICML
+    conference_short: "ICML '26"
     conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2026.
     pdf: https://openreview.net/forum?id=VPOFg0VBFx
 
   - title: "DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning"
     authors: Yaxuan Wang, Chris Yuhao Liu, Quan Liu, <strong>Jinlong Pang</strong>, Wei Wei, Yujia Bao, Yang Liu
-    conference_short: ICLR
+    conference_short: "ICLR '26"
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2026.
     pdf: https://arxiv.org/abs/2511.05784
     image: ./assets/img/pubs/dragon.webp
 
   - title: "Evaluating LLM-contaminated Crowdsourcing Data Without Ground Truth"
     authors: Yichi Zhang*, <strong>Jinlong Pang*</strong>, Zhaowei Zhu, Yang Liu (*Equal contribution)
-    conference_short: NeurIPS
+    conference_short: "NeurIPS '25"
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025.
     pdf: https://openreview.net/forum?id=kMIhNcIZGb
 
   - title: "Token Cleaning: Fine-Grained Data Selection for LLM Supervised Fine-Tuning"
     authors: <strong>Jinlong Pang</strong>, Na Di, Zhaowei Zhu, Jiaheng Wei, Hao Cheng, Chen Qian, Yang Liu
-    conference_short: ICML
+    conference_short: "ICML '25"
     conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2025.
     pdf: https://arxiv.org/abs/2502.01968
     code: https://github.com/UCSC-REAL/TokenCleaning
@@ -35,7 +35,7 @@ main:
 
   - title: "Improving Data Efficiency via Curating LLM-Driven Rating Systems"
     authors: <strong>Jinlong Pang</strong>, Jiaheng Wei, Ankit Parag Shah, Zhaowei Zhu, Yaxuan Wang, Chen Qian, Yang Liu, Yujia Bao, Wei Wei
-    conference_short: ICLR
+    conference_short: "ICLR '25"
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2025.
     pdf: https://arxiv.org/abs/2410.10877
     code: https://github.com/UCSC-REAL/DS2
@@ -43,14 +43,14 @@ main:
 
   - title: "LLM Unlearning via Loss Adjustment with Only Forget Data"
     authors: Yaxuan Wang, Jiaheng Wei, Chris Yuhao Liu, <strong>Jinlong Pang</strong>, Quan Liu, Ankit Parag Shah, Yujia Bao, Yang Liu, Wei Wei
-    conference_short: ICLR
+    conference_short: "ICLR '25"
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2025.
     pdf: https://arxiv.org/abs/2410.11143
     code: https://github.com/UCSC-REAL/FLAT
 
   - title: "Fairness without Harm: An Influence-Guided Active Sampling Approach"
     authors: <strong>Jinlong Pang*</strong>, Jialu Wang*, Zhaowei Zhu*, Yuanshun Yao, Chen Qian, Yang Liu (*Equal contribution)
-    conference_short: NeurIPS
+    conference_short: "NeurIPS '24"
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2024.
     pdf: https://arxiv.org/abs/2402.12789
     code: https://github.com/UCSC-REAL/FairnessWithoutHarm
