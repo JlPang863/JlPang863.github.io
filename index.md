@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-<p style="border-left:4px solid #39c;padding:6px 12px;margin:0 0 18px;background:rgba(51,153,204,0.08);"><strong>I am on the job market</strong> for full-time research scientist positions in industry. Feel free to reach out by email.</p>
+<p style="border-left:4px solid #d93025;padding:6px 12px;margin:0 0 18px;background:rgba(217,48,37,0.07);"><strong style="color:#d93025;">I am on the job market</strong> for full-time research scientist positions in industry. Feel free to reach out by email.</p>
 
 I am a fifth-year Ph.D. student in Computer Science and Engineering at the [University of California, Santa Cruz](https://www.ucsc.edu/), co-advised by Prof. [Yang Liu](http://www.yliuu.com/) and Prof. [Chen Qian](https://users.soe.ucsc.edu/~qian/). My research focuses on data-centric training of large language models (LLMs), including data quality evaluation, token-level data selection, and preference alignment. My recent work also explores efficient LLM inference through KV cache reuse.
 
