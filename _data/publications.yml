@@ -1,0 +1,86 @@
+main:
+
+  - title: "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse"
+    authors: Yi Zhong*, <strong>Jinlong Pang*</strong>, Cheng-Wei Ching, Chaeeun Kim, Rui Zhang, Chen Qian, Liting Hu (*Equal contribution)
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    image: ./assets/img/pubs/surrokv.webp
+
+  - title: "Detecting Errors in AI-Generated Annotations: When and Why Semantic Neighbors Help"
+    authors: Na Di, Ling Li, Zhe Tang, Hao Cheng, <strong>Jinlong Pang</strong>, Jiaheng Wei, Zhaowei Zhu
+    conference_short: ICML
+    conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2026.
+    pdf: https://openreview.net/forum?id=VPOFg0VBFx
+
+  - title: "DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning"
+    authors: Yaxuan Wang, Chris Yuhao Liu, Quan Liu, <strong>Jinlong Pang</strong>, Wei Wei, Yujia Bao, Yang Liu
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2026.
+    pdf: https://arxiv.org/abs/2511.05784
+    image: ./assets/img/pubs/dragon.webp
+
+  - title: "Evaluating LLM-contaminated Crowdsourcing Data Without Ground Truth"
+    authors: Yichi Zhang*, <strong>Jinlong Pang*</strong>, Zhaowei Zhu, Yang Liu (*Equal contribution)
+    conference_short: NeurIPS
+    conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025.
+    pdf: https://openreview.net/forum?id=kMIhNcIZGb
+
+  - title: "Token Cleaning: Fine-Grained Data Selection for LLM Supervised Fine-Tuning"
+    authors: <strong>Jinlong Pang</strong>, Na Di, Zhaowei Zhu, Jiaheng Wei, Hao Cheng, Chen Qian, Yang Liu
+    conference_short: ICML
+    conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2025.
+    pdf: https://arxiv.org/abs/2502.01968
+    code: https://github.com/UCSC-REAL/TokenCleaning
+    image: ./assets/img/pubs/token_cleaning.webp
+
+  - title: "Improving Data Efficiency via Curating LLM-Driven Rating Systems"
+    authors: <strong>Jinlong Pang</strong>, Jiaheng Wei, Ankit Parag Shah, Zhaowei Zhu, Yaxuan Wang, Chen Qian, Yang Liu, Yujia Bao, Wei Wei
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2025.
+    pdf: https://arxiv.org/abs/2410.10877
+    code: https://github.com/UCSC-REAL/DS2
+    image: ./assets/img/pubs/ds2.webp
+
+  - title: "LLM Unlearning via Loss Adjustment with Only Forget Data"
+    authors: Yaxuan Wang, Jiaheng Wei, Chris Yuhao Liu, <strong>Jinlong Pang</strong>, Quan Liu, Ankit Parag Shah, Yujia Bao, Yang Liu, Wei Wei
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2025.
+    pdf: https://arxiv.org/abs/2410.11143
+    code: https://github.com/UCSC-REAL/FLAT
+
+  - title: "Fairness without Harm: An Influence-Guided Active Sampling Approach"
+    authors: <strong>Jinlong Pang*</strong>, Jialu Wang*, Zhaowei Zhu*, Yuanshun Yao, Chen Qian, Yang Liu (*Equal contribution)
+    conference_short: NeurIPS
+    conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2024.
+    pdf: https://arxiv.org/abs/2402.12789
+    code: https://github.com/UCSC-REAL/FairnessWithoutHarm
+    image: ./assets/img/pubs/fairness.webp
+
+preprints:
+
+  - title: "GRAIN: Gradient-Referenced Alignment of Informative Tokens for LLM Supervised Fine-Tuning"
+    authors: <strong>Jinlong Pang</strong>, Yi Zhong, Chen Qian, Yang Liu
+    conference_short: Preprint
+    conference: Preprint, 2026.
+    image: ./assets/img/pubs/grain.webp
+
+  - title: "Small-Margin Preferences Still Matter If You Train Them Right"
+    authors: <strong>Jinlong Pang</strong>, Zhaowei Zhu, Na Di, Yichi Zhang, Yaxuan Wang, Chen Qian, Yang Liu
+    conference_short: arXiv
+    conference: arXiv preprint, 2026.
+    pdf: https://arxiv.org/abs/2602.00954
+    image: ./assets/img/pubs/small_margin.webp
+
+  - title: "Incentivizing High-quality Participation From Federated Learning Agents"
+    authors: <strong>Jinlong Pang</strong>, Jiaheng Wei, Yifan Hua, Chen Qian, Yang Liu
+    conference_short: arXiv
+    conference: arXiv preprint, 2025.
+    pdf: https://arxiv.org/abs/2506.16731
+    image: ./assets/img/pubs/fl_incentive.webp
+
+  - title: "Automatic Dataset Construction (ADC): Sample Collection, Data Curation, and Beyond"
+    authors: Minghao Liu, Zonglin Di, Jiaheng Wei, Zhongruo Wang, Hengxiang Zhang, Ruixuan Xiao, Haoyu Wang, <strong>Jinlong Pang</strong>, Hao Cheng, Ankit Shah, Hongxin Wei, Xinlei He, Zhaowei Zhu, Haobo Wang, Lei Feng, Jindong Wang, James Davis, Yang Liu
+    conference_short: arXiv
+    conference: arXiv preprint, 2024.
+    pdf: https://arxiv.org/abs/2408.11338
+    image: ./assets/img/pubs/adc.webp

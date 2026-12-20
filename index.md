@@ -1,0 +1,40 @@
+---
+layout: homepage
+---
+
+## About Me
+
+I am a fifth-year Ph.D. student in Computer Science and Engineering at the [University of California, Santa Cruz](https://www.ucsc.edu/), co-advised by Prof. [Yang Liu](http://www.yliuu.com/) and Prof. [Chen Qian](https://users.soe.ucsc.edu/~qian/). My research focuses on data-centric training of large language models (LLMs), including data quality evaluation, token-level data selection, and preference alignment. My recent work also explores efficient LLM inference through KV cache reuse.
+
+I previously worked as a student researcher at Google Search and as a research intern at the Accenture Center for Advanced AI. Before joining UCSC, I earned an M.Eng. in Cyberspace Security and B.Eng. degrees in Nuclear Engineering and Computer Science from [Wuhan University](https://www.whu.edu.cn/).
+
+## Research Interests
+
+- **Data-centric LLM training:** data quality evaluation, token-level data selection, preference alignment
+- **Efficient LLM inference:** KV cache reuse for long-context and retrieval-augmented generation
+- **Earlier work:** fairness in machine learning, incentive mechanisms for federated learning
+
+## News
+
+- **[December 2026]** Our paper on surrogate-context KV cache reuse (SurroKV) was accepted to ICLR 2027.
+- **[October 2026]** I will serve on the program committee of IJCAI 2027.
+- **[April 2026]** Our paper on detecting errors in AI-generated annotations was accepted to ICML 2026.
+- **[January 2026]** DRAGON, our paper on in-context LLM unlearning, was accepted to ICLR 2026.
+- **[December 2025]** I joined Google Search as a student researcher.
+- **[September 2025]** Our paper on evaluating LLM-contaminated crowdsourcing data was accepted to NeurIPS 2025.
+- **[June 2025]** I returned to the Accenture Center for Advanced AI for a second research internship.
+- **[May 2025]** Token Cleaning was accepted to ICML 2025.
+- **[January 2025]** Two papers (DS2 and FLAT) were accepted to ICLR 2025.
+- **[September 2024]** Fairness without Harm was accepted to NeurIPS 2024.
+- **[June 2024]** I joined the Accenture Center for Advanced AI as a research intern.
+
+{% include_relative _includes/publications.md %}
+
+{% include_relative _includes/preprints.md %}
+
+## Experience
+
+- **Google, Mountain View** — Student Researcher, Google Search (December 2025–June 2026)
+- **Accenture Center for Advanced AI, Mountain View** — Research Intern (June 2025–September 2025; June 2024–September 2024)
+
+{% include_relative _includes/service.md %}
