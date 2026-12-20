@@ -36,6 +36,12 @@ My research focuses on data-centric LLM training and efficient LLM inference:
 
 {% include_relative _includes/preprints.md %}
 
+## Education
+
+- **University of California, Santa Cruz** — Ph.D. in Computer Science and Engineering (September 2022–present). Advisors: Prof. Yang Liu and Prof. Chen Qian
+- **Wuhan University** — M.Eng. in Cyberspace Security, with honors (September 2019–June 2022). Advisor: Prof. Ruiting Zhou
+- **Wuhan University** — B.Eng. in Nuclear Engineering and Technology; B.Eng. in Computer Science and Technology (September 2015–June 2019)
+
 ## Experience
 
 - **Google, Mountain View** — Student Researcher, Google Search (December 2025–June 2026)
