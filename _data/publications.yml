@@ -49,6 +49,7 @@ main:
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2025.
     pdf: https://arxiv.org/abs/2410.11143
     code: https://github.com/UCSC-REAL/FLAT
+    image: ./assets/img/pubs/flat.webp
 
   - title: "Fairness without Harm: An Influence-Guided Active Sampling Approach"
     authors: <strong>Jinlong Pang*</strong>, Jialu Wang*, Zhaowei Zhu*, Yuanshun Yao, Chen Qian, Yang Liu (*Equal contribution)
