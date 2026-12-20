@@ -4,11 +4,11 @@ layout: homepage
 
 ## About Me
 
-<p style="border-left:4px solid #d93025;padding:6px 12px;margin:0 0 18px;background:rgba(217,48,37,0.07);"><strong style="color:#d93025;">I am on the job market</strong> for full-time research scientist positions in industry. Feel free to reach out by email.</p>
-
 I am a fifth-year Ph.D. student in Computer Science and Engineering at the [University of California, Santa Cruz](https://www.ucsc.edu/), co-advised by Prof. [Yang Liu](http://www.yliuu.com/) and Prof. [Chen Qian](https://users.soe.ucsc.edu/~qian/). My research focuses on data-centric training of large language models (LLMs), including data quality evaluation, token-level data selection, and preference alignment. My recent work also explores efficient LLM inference through KV cache reuse.
 
 I previously worked as a student researcher at Google Search and as a research intern at the Accenture Center for Advanced AI. Before joining UCSC, I earned an M.Eng. in Cyberspace Security and B.Eng. degrees in Nuclear Engineering and Computer Science from [Wuhan University](https://www.whu.edu.cn/).
+
+<p style="border-left:4px solid #d93025;padding:6px 12px;margin:4px 0 18px;background:rgba(217,48,37,0.07);"><strong style="color:#d93025;">I am on the job market</strong> for full-time research scientist positions in industry. Feel free to reach out by email.</p>
 
 ## Research Interests
 
