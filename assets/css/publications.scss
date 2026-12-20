@@ -2,3 +2,12 @@
 ---
 
 @import "minimal-light-publications";
+
+// ---- Local overrides (2026-12-19): fixed image column so entries align; slightly larger text ----
+@media screen and (min-width: 481px) {
+  .publications ol.bibliography li .pub-row > .col-sm-3 { flex: 0 0 200px; max-width: 200px; box-sizing: border-box; }
+  .publications ol.bibliography li .pub-row > .col-sm-3.no-teaser { text-align: left; }
+  .publications ol.bibliography li .pub-row > .col-sm-9 { flex: 1 1 auto; }
+}
+.publications ol.bibliography li .title { font-size: 1.02rem; }
+.publications ol.bibliography li .author, .publications ol.bibliography li .periodical { font-size: 0.95rem; }
