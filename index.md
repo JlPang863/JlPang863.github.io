@@ -37,7 +37,8 @@ My research focuses on data-centric LLM training and efficient LLM inference thr
 ## Experience
 
 - **Google, Mountain View** — Student Researcher, Google Search (December 2025–June 2026)
-- **Accenture Center for Advanced AI, Mountain View** — Research Intern (June 2025–September 2025; June 2024–September 2024)
+- **Accenture Center for Advanced AI, Mountain View** — Research Intern (June 2025–September 2025)
+- **Accenture Center for Advanced AI, Mountain View** — Research Intern (June 2024–September 2024)
 
 ## Honors & Awards
 
