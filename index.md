@@ -10,7 +10,7 @@ I previously worked as a student researcher at Google Search and as a research i
 
 ## Research Interests
 
-My research focuses on data-centric LLM training and efficient LLM inference through KV cache reuse:
+My research focuses on data-centric LLM training and efficient LLM inference:
 
 - **Data-centric LLM training:** data quality evaluation, token-level data selection, preference alignment
 - **Efficient LLM inference:** KV cache reuse for long-context and retrieval-augmented generation

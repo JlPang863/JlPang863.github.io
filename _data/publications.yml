@@ -11,6 +11,7 @@ main:
     conference_short: "ICML '26"
     conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2026.
     pdf: https://openreview.net/forum?id=VPOFg0VBFx
+    image: ./assets/img/pubs/icml26_sage.webp
 
   - title: "DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning"
     authors: Yaxuan Wang, Chris Yuhao Liu, Quan Liu, <strong>Jinlong Pang</strong>, Wei Wei, Yujia Bao, Yang Liu
@@ -24,6 +25,7 @@ main:
     conference_short: "NeurIPS '25"
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025.
     pdf: https://openreview.net/forum?id=kMIhNcIZGb
+    image: ./assets/img/pubs/neurips25_crowd.webp
 
   - title: "Token Cleaning: Fine-Grained Data Selection for LLM Supervised Fine-Tuning"
     authors: <strong>Jinlong Pang</strong>, Na Di, Zhaowei Zhu, Jiaheng Wei, Hao Cheng, Chen Qian, Yang Liu
@@ -54,6 +56,7 @@ main:
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2024.
     pdf: https://arxiv.org/abs/2402.12789
     code: https://github.com/UCSC-REAL/FairnessWithoutHarm
+    image: ./assets/img/pubs/fairness.webp
 
 preprints:
 
@@ -68,12 +71,14 @@ preprints:
     conference_short: arXiv
     conference: arXiv preprint, 2026.
     pdf: https://arxiv.org/abs/2602.00954
+    image: ./assets/img/pubs/small_margin.webp
 
   - title: "Incentivizing High-quality Participation From Federated Learning Agents"
     authors: <strong>Jinlong Pang</strong>, Jiaheng Wei, Yifan Hua, Chen Qian, Yang Liu
     conference_short: arXiv
     conference: arXiv preprint, 2025.
     pdf: https://arxiv.org/abs/2506.16731
+    image: ./assets/img/pubs/fl_incentive.webp
 
   - title: "Automatic Dataset Construction (ADC): Sample Collection, Data Curation, and Beyond"
     authors: Minghao Liu, Zonglin Di, Jiaheng Wei, Zhongruo Wang, Hengxiang Zhang, Ruixuan Xiao, Haoyu Wang, <strong>Jinlong Pang</strong>, Hao Cheng, Ankit Shah, Hongxin Wei, Xinlei He, Zhaowei Zhu, Haobo Wang, Lei Feng, Jindong Wang, James Davis, Yang Liu
