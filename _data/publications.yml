@@ -4,6 +4,7 @@ main:
     authors: Yi Zhong*, <strong>Jinlong Pang*</strong>, Cheng-Wei Ching, Chaeeun Kim, Rui Zhang, Chen Qian, Liting Hu (*Equal contribution)
     conference_short: "ICLR '27"
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    pdf: https://arxiv.org/abs/2612.32638
     image: ./assets/img/pubs/surrokv.webp
 
   - title: "Detecting Errors in AI-Generated Annotations: When and Why Semantic Neighbors Help"
